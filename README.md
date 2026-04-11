@@ -14,7 +14,7 @@
 ![](https://github-readme-stats-orcin-xi-95.vercel.app/api/top-langs/?username=Zetta-tech&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy-6i5zu5y6d-zetta-techs-projects.vercel.app/?username=Zetta-tech&theme=radical&no-frame=false&no-bg=false&margin-w=4&v=1)
+![](https://github-profile-trophy-6i5zu5y6d-zetta-techs-projects.vercel.app/?username=Zetta-tech&theme=radical&no-frame=false&no-bg=false&margin-w=4&v=999)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
